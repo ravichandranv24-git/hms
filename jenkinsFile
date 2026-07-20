@@ -58,7 +58,11 @@ pipeline {
                 }
             }
         }
-
+     stage('Install Playwright Chromium') {
+    steps {
+        bat 'npx playwright install --with-deps chromium'
+    }
+}
         stage('Run Tests') {
             steps {
                 bat 'npx playwright test tests/admin'
