@@ -1,0 +1,23 @@
+[
+  {
+    "specialization": "ENT",
+    "doctorName": "Anuj kumar",
+    "expectedFee": "500",
+    "date": "2026-08-01",
+    "time": "11:00 AM"
+  },
+  {
+    "specialization": "Cardiology",
+    "doctorName": "Ravi Sharma",
+    "expectedFee": "700",
+    "date": "2026-08-05",
+    "time": "3:00 PM"
+  },
+  {
+    "specialization": "Neurologists",
+    "doctorName": "pradeep raj",
+    "expectedFee": "1500",
+    "date": "2026-08-21",
+    "time": "4:30 PM"
+  }
+]

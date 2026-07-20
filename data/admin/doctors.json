@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Ravi Sharma",
+    "specialization": "Cardiology",
+    "clinicAddress": "B 45 Green Park, New Delhi",
+    "consultancyFees": 700,
+    "contactNo": "9876543210",
+    "email": "ravi.sharma@test.com"
+  },
+  {
+    "name": "Neha Verma",
+    "specialization": "Dermatology",
+    "clinicAddress": "C 12 Sector 21, Noida",
+    "consultancyFees": 600,
+    "contactNo": "9812345678",
+    "email": "neha.verma@test.com"
+  },
+  {
+    "name": "Amit kumar",
+    "specialization": "ENT",
+    "clinicAddress": "A 123 XYZ Apartment Raj Nagar Ext Ghaziabad",
+    "consultancyFees": 500,
+    "contactNo": "9900112233",
+    "email": "amitk@test.com"
+  }
+]

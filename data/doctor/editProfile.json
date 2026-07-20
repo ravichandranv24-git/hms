@@ -1,0 +1,15 @@
+{
+  "updateFeesOnly": {
+    "consultancyFees": 550
+  },
+  "updateClinicAddress": {
+    "clinicAddress": "vellor tamilnadu"
+  },
+  "fullUpdate": {
+    "specialization": "Neurologists",
+    "name": "pradeep raj",
+    "clinicAddress": "vellor tamilnadu",
+    "consultancyFees": 1500,
+    "contactNo": "9876543210"
+  }
+}

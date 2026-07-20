@@ -1,0 +1,6 @@
+{
+  "valid": { "username": "johndoe12@test.com", "password": "Test@123" },
+  "invalidPassword": { "username": "johndoe12@test.com", "password": "WrongPass@123" },
+  "unregisteredUser": { "username": "tester4", "password": "SomePass@123" },
+  "empty": { "username": "", "password": "" }
+}
