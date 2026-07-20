@@ -1,0 +1,68 @@
+pipeline {
+    agent any
+
+    tools {
+        nodejs 'NodeJS'
+    }
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Install Dependencies') {
+            steps {
+                bat 'npm install'
+            }
+        }
+
+        stage('Create .env') {
+            steps {
+                withCredentials([
+                    string(credentialsId: 'BASE_URL', variable: 'BASE_URL'),
+
+                    usernamePassword(
+                        credentialsId: 'admin-login',
+                        usernameVariable: 'ADMIN_USER',
+                        passwordVariable: 'ADMIN_PASS'
+                    ),
+
+                    usernamePassword(
+                        credentialsId: 'doctor-login',
+                        usernameVariable: 'DOCTOR_USER',
+                        passwordVariable: 'DOCTOR_PASS'
+                    ),
+
+                    usernamePassword(
+                        credentialsId: 'patient-login',
+                        usernameVariable: 'PATIENT_USER',
+                        passwordVariable: 'PATIENT_PASS'
+                    )
+                ]) {
+
+                    bat '''
+                    echo BASE_URL=%BASE_URL% > .env
+
+                    echo ADMIN_USER=%ADMIN_USER% >> .env
+                    echo ADMIN_PASS=%ADMIN_PASS% >> .env
+
+                    echo DOCTOR_USER=%DOCTOR_USER% >> .env
+                    echo DOCTOR_PASS=%DOCTOR_PASS% >> .env
+
+                    echo PATIENT_USER=%PATIENT_USER% >> .env
+                    echo PATIENT_PASS=%PATIENT_PASS% >> .env
+                    '''
+                }
+            }
+        }
+
+        stage('Run Tests') {
+            steps {
+                bat 'npx playwright test tests/admin'
+            }
+        }
+    }
+}
